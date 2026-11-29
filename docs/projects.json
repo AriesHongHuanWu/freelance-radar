@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "upwork-022126571230035115437",
+      "title": "n8n 訂單通知與重複寄送防護",
+      "category": "AI／資料",
+      "pay": "US$250／案",
+      "note": "案主已有 Google 表單與試算表。用 n8n 把新訂單欄位整理成 Gmail 通知，驗證同一筆重跑不重寄，並交付可維護的工作流程。案主要求 5 天內交付。11/29 原案列全球遠端、一次性，50+ 份提案、3 人面試。若案主備妥工作區和測試帳號，並以一份試算表、一個收件地址、約 5–6.5 小時為估算，扣最高 15% 服務費後約 US$33–43／小時，另計 Connects。登入後再核對是否接受提案、所需 Connects 和提案截止。",
+      "url": "https://www.upwork.com/freelance-jobs/apply/n8n-Workflow-Automation-Google-Form-Orders-Google-Sheets-Duplicate-Free-Gmail-Notifications_~022126571230035115437/",
+      "priority": 1,
+      "type": "Project",
+      "source": "Upwork",
+      "company": "Upwork",
+      "screen": "提案",
+      "region": "全球遠端",
+      "verified": "2026-11-29",
+      "expires": 1796086800
+    },
+    {
+      "id": "upwork-022126744920631750600",
+      "title": "品牌社群廣告短片剪輯",
+      "category": "影片／音訊",
+      "pay": "US$200／案",
+      "note": "將案主約 30–60 分鐘素材剪成 5–7 支各 15–30 秒的社群或廣告短片，可搭文字與音樂。11/29 原案列全球遠端及一次性案，也標示日後可能轉長期。20–50 份提案，4 人面試。若能先協議五支、單一尺寸、統一版式及一輪小改，約 4.5–5.5 小時，扣最高 15% 服務費後約 US$31–38／小時，另計 Connects。原案未列截止，登入後核對是否接受提案和所需 Connects。",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Video-Editor-for-Company-Social-Media-Posts-Ads_~022126744920631750600/",
+      "priority": 2,
+      "type": "Project",
+      "source": "Upwork",
+      "company": "Upwork",
+      "screen": "提案",
+      "region": "全球遠端",
+      "verified": "2026-11-29",
+      "expires": 1796086800
+    },
+    {
       "id": "upwork-022126202079384891984",
       "title": "3D 列印產品建模",
       "category": "3D／CAD",
