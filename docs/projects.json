@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "upwork-022127929207899140372",
+      "title": "30–45 秒音樂人紀錄短片剪輯",
+      "category": "影片／音訊",
+      "pay": "US$150／案",
+      "note": "案主提供拍攝素材、旁白與字幕，製作一支 30–45 秒的紀錄風短片，按配樂調整節奏、做基礎調色和自然轉場。公開原案索引列全球遠端、一次性固定價，當時顯示 5–10 份提案、0 人面試，未列截止或試剪要求。若素材已整理、一種比例、一輪修改，估 3–4 小時，按最高 15% 服務費約 US$32–43／小時，另計 Connects。原頁未能直接載入，登入後核對是否仍可投、所需 Connects 和交期。",
+      "url": "https://www.upwork.com/freelance-jobs/apply/Cinematic-Video-Editor_~022127929207899140372/",
+      "priority": 1,
+      "source": "Upwork",
+      "company": "Upwork",
+      "region": "全球遠端",
+      "type": "Project",
+      "screen": "提案／附既有作品",
+      "verified": "2026-12-02",
+      "expires": 1796346000
+    },
+    {
+      "id": "tasker-TK26120217HUYT94",
+      "title": "美妝產品 AI 廣告影片",
+      "category": "影片／音訊",
+      "pay": "約 NT$20,000／案",
+      "note": "案主提供防曬素顏霜的高清產品去背圖，徵有專櫃感的短影音廣告，預算含基本修改。12/02 原頁列可遠端及搶先提案，需 TaskerGo。完整版、所需額度及截止未公開。提案前先確認支數、秒數、尺寸、修改輪次與工具費。若是一支 15–30 秒影片、一種尺寸且素材齊全，估 12–18 小時，約 NT$1,111–1,667／小時，未扣工具和提案成本。",
+      "url": "https://www.tasker.com.tw/cases/TK26120217HUYT94",
+      "priority": 2,
+      "source": "Tasker",
+      "company": "Tasker",
+      "region": "台灣可遠端",
+      "type": "Project",
+      "screen": "提案／附既有作品",
+      "verified": "2026-12-02",
+      "expires": 1796346000
+    },
+    {
       "id": "upwork-022126571230035115437",
       "title": "n8n 訂單通知與重複寄送防護",
       "category": "AI／資料",
