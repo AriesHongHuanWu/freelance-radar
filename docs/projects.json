@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "freelancer-40853595",
+      "title": "足球中後衛大學招募精華",
+      "category": "影片／音訊",
+      "pay": "US$30–250／案",
+      "note": "剪一支 2–3 分鐘的大學招募用足球精華。案主提供比賽與戰術片段，開頭要凸顯中後衛的傳球與後場出球，每個片段開頭用圈或箭頭標示球員，並交 YouTube 或 Vimeo 連結。12/07 原頁可讀，公開 API 顯示開放競標、未列地區限制、59 份出價。案主接受既有足球或其他運動精華案例。若限一支成片、案主有整理重點片段或時間碼、一次修改，建議報 US$200，估 4–6 小時，扣 10% 成交費後約 US$30–45／小時。平台初始免費投標額度有限，標準錢包門檻 US$20。依平台資料推算台灣時間 12/14 06:44 左右截止，以平台倒數為準。",
+      "url": "https://www.freelancer.com/projects/adobe-premiere-pro/Soccer-Recruitment-Highlight-Reel",
+      "priority": 1,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／必附既有運動作品",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-07",
+      "expires": 1797201877
+    },
+    {
+      "id": "freelancer-40852385",
+      "title": "印尼森林火災宣導 Reels",
+      "category": "影片／音訊",
+      "pay": "US$250–750／案",
+      "note": "製作一支 30–45 秒直式宣導片，含授權影像或動態圖形、簡潔字卡、配樂與 MP4，另交可編輯專案。案主接受 Premiere Pro、Final Cut 或 DaVinci Resolve。12/07 原頁可讀，公開 API 顯示開放競標、未列地區限制、61 份出價，未列試剪要求。若限一支成片、一種尺寸、一輪修改且只用現有或免費商用授權素材，建議報 US$320，估 7–9 小時，扣 10% 成交費後約 US$32–41／小時。案主未列是否需要旁白或素材採購，先確認後再報。標準錢包門檻 US$20。推算台灣時間 12/13 10:17 左右截止，以平台倒數為準。",
+      "url": "https://www.freelancer.com/projects/motion-graphics/Indonesia-Forest-Fire-Awareness-Reel",
+      "priority": 2,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／附既有作品",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-07",
+      "expires": 1797128221
+    },
+    {
       "id": "freelancer-40852287",
       "title": "單一球員長曲棍球比賽精華",
       "category": "影片／音訊",
