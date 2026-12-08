@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "freelancer-40854858",
+      "title": "極簡設計師作品集網站",
+      "category": "前端／軟體",
+      "pay": "INR ₹12,500–37,500／案",
+      "note": "一次性交付以圖片為主的響應式作品集。案主要求首頁、作品區、關於與聯絡，首頁突出 3–5 件作品；接受客製網站，沒有購物功能。12/08 官方頁與公開 API 顯示開放競標、164 份出價，未限地區，未列實作測驗。若圖文齊全、個別作品共用版型、一次集中修改，可報 ₹35,000，估 8–11 小時，按 1 INR 約 0.01078 USD 並扣 10% 成交費後約 US$31–42／小時。標準錢包門檻 US$20。依平台資料推算 12/14 23:44 台灣時間截止，以平台倒數為準。",
+      "url": "https://www.freelancer.com/projects/web-design/minimal-designer-portfolio-website",
+      "priority": 1,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／可附既有網站作品",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-08",
+      "expires": 1797263049
+    },
+    {
+      "id": "freelancer-40854800",
+      "title": "Figma 單頁網站與結帳",
+      "category": "前端／軟體",
+      "pay": "US$250–750／案",
+      "note": "將案主提供的 Figma 做成一個響應式銷售頁，含可操作的購買流程。12/08 官方頁與公開 API 顯示開放競標、323 份出價，未限地區，未列實作測驗。若只有單一商品、一種語言、案主提供已可用的託管結帳及設計素材、含一次集中修改，可報 US$460，估 9–13 小時，扣 10% 成交費後約 US$32–46／小時。先問商品數、付款服務與訂單完成頁。標準錢包門檻 US$20。依平台資料推算 12/14 22:58 台灣時間截止，以平台倒數為準。",
+      "url": "https://www.freelancer.com/projects/figma/build-figma-landing-page-store",
+      "priority": 2,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／可附既有網站作品",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-08",
+      "expires": 1797260303
+    },
+    {
       "id": "freelancer-40853595",
       "title": "足球中後衛大學招募精華",
       "category": "影片／音訊",
