@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "freelancer-40856722",
+      "title": "無人機服務與影片作品展示網站",
+      "category": "前端／軟體",
+      "pay": "US$250–750／案",
+      "note": "以服務與歷年空拍作品為核心，需有個別作品頁及影片展示。12/09 原案與公開 API 顯示開放遠端競標，未列地區限制或測驗，385 份出價。若限案主供圖文及影片連結、最多 6 個共用版型的作品、一次集中修改，可報 US$490，估 10–14 小時，扣 10% 成交費後約 US$32–44／小時。投標標準餘額 US$20。平台資料推估台灣時間 12/16 00:19 結標，以倒數為準。",
+      "url": "https://www.freelancer.com/projects/css/drone-services-showcase-website",
+      "priority": 1,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／可附既有作品",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-09",
+      "expires": 1797351595
+    },
+    {
+      "id": "freelancer-40856766",
+      "title": "補完既有 Wix 商業網站",
+      "category": "前端／軟體",
+      "pay": "US$125–250／案",
+      "note": "沿用 Wix 現有網站補齊服務項目、簡介、作品和過往案例，確認公開連結及手機畫面可用。12/09 原案與公開 API 顯示開放遠端競標，未列地區限制或測驗，285 份出價。案主要求本週末前完成，確切時間與時區未公布，與平台結標分開計算。若沿用版型、素材齊全並限一次修改，可報 US$250，估 5–7 小時，扣 10% 成交費後約 US$32–45／小時。投標標準餘額 US$20。平台資料推估台灣時間 12/16 00:51 結標，以倒數為準。",
+      "url": "https://www.freelancer.com/projects/css/finish-partially-built-business-website",
+      "priority": 2,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／可附既有作品",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-09",
+      "expires": 1797353514
+    },
+    {
       "id": "freelancer-40854858",
       "title": "極簡設計師作品集網站",
       "category": "前端／軟體",
