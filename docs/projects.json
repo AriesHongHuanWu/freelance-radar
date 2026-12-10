@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "freelancer-40859785",
+      "title": "可選取文字的 PDF 批次轉 Word",
+      "category": "AI／資料",
+      "pay": "INR ₹12,500–37,500／案",
+      "note": "把可選取文字的 PDF 轉成可編輯 Word，核對閱讀順序和漏字，交乾淨版面。原案未公布總頁數或交件日期。若合計不超過 120 頁、以單欄文字為主、依原檔分別輸出且含一次修訂，建議報 ₹28,000，估 6–9 小時，按平台匯率扣 10% 費後約 US$30–45／小時。12/10 原頁可讀、公開 API 顯示開放競標及約 30 份出價。推估 12/17 19:00 台灣時間結標，以平台倒數為準。 標準投標帳戶餘額 US$20。",
+      "url": "https://www.freelancer.com/projects/microsoft-word/convert-pdfs-editable-word-40859785",
+      "priority": 1,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／可附既有作品",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-10",
+      "expires": 1797505247
+    },
+    {
+      "id": "freelancer-40859836",
+      "title": "百葉窗產品功能短片",
+      "category": "影片／音訊",
+      "pay": "GBP £250–750／案",
+      "note": "製作讓屋主理解產品特性與選購差異的百葉窗說明短片，案主要求過往作品。原案未公布支數、原素材或交期。若案主提供素材和已確認規格，限 3 支 30–45 秒、同一尺寸、一次集中修訂，可報 £420；估 12–15 小時，按平台匯率扣 10% 費後約 US$33–41／小時。12/10 原頁可讀、公開 API 顯示開放競標及約 99 份出價。推估 12/17 19:49 台灣時間結標，以平台倒數為準。 標準投標帳戶餘額 US$20。",
+      "url": "https://www.freelancer.com/projects/content-creation/Short-Product-Videos-for-Blinds",
+      "priority": 1,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／可附既有作品",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-10",
+      "expires": 1797508174
+    },
+    {
       "id": "freelancer-40856722",
       "title": "無人機服務與影片作品展示網站",
       "category": "前端／軟體",
