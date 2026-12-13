@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "category": "影片／音訊",
+      "priority": 1,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／原文未列實作測驗",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-13",
+      "id": "freelancer-40863074",
+      "title": "街頭服飾新品短片｜15 秒直式廣告",
+      "pay": "CAD C$30–250／案",
+      "url": "https://www.freelancer.com/projects/ai-video-editing/streetwear-reel-creation",
+      "expires": 1797685237,
+      "note": "案主提供三款商品參考照，要求保留顏色、材質與細節。交 1 支 15 秒直式 1080p MP4，含免版稅音樂、一次修改，無文字或標誌。必用 Higgsfield，案主負擔點數，理想交期 1 天。先確認能否以邀請方式取得工作區權限及商品相似度的驗收標準。建議 C$210，估 4 小時，依平台匯率及 10% 成交費約 US$33／小時。部分案投標需帳戶餘額，依投標表為準。"
+    },
+    {
+      "category": "影片／音訊",
+      "priority": 1,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／原文未列實作測驗",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-13",
+      "id": "freelancer-40863006",
+      "title": "旅遊素材剪成電影感短片",
+      "pay": "CAD C$250–750／案",
+      "url": "https://www.freelancer.com/projects/adobe-premiere-pro/cinematic-travel-video-edit-40863006",
+      "expires": 1797681224,
+      "note": "客戶提供旅遊素材，交一支含調色、配樂對拍及轉場的短片，視情況附可編輯專案。原案未列素材時數、成片長度或交件日。若原素材在 45 分鐘內、成片 2–3 分鐘、含一次集中修改，可報 C$400；估 7–8 小時，依平台匯率及 10% 成交費約 US$31–36／小時。部分案投標需帳戶餘額，依投標表為準。"
+    },
+    {
       "id": "freelancer-40862296",
       "title": "單支 Instagram Reel｜剪輯、調色與字幕",
       "category": "影片／音訊",
