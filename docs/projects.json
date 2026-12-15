@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "freelancer-40868348",
+      "title": "資料分析報表自動化｜交付腳本與操作說明",
+      "category": "AI／資料",
+      "pay": "INR ₹12,500–37,500／案",
+      "note": "案主需要可重複執行的資料分析與報表產生工具，含操作說明；原文未列資料格式、指標或交件日。若限一種固定 CSV／Excel 格式、一份已定義指標的報表及一次集中修改，不含串接、部署或儀表板，可報 ₹26,000；估 7–8.5 小時，依平台匯率及 10% 成交費約 US$30–36／小時。12/16 查核開放、17 份出價；推估 12/23 01:06 台灣時間結標，以平台倒數為準。部分案件投標需可用餘額。",
+      "url": "https://www.freelancer.com/projects/data-analysis/data-analysis-reporting-automation",
+      "priority": 1,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／原文未列實作測驗",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-16",
+      "expires": 1797959202
+    },
+    {
+      "id": "freelancer-40867189",
+      "title": "修改既有 STL｜調整尺寸與列印網格",
+      "category": "3D／CAD",
+      "pay": "USD US$30–250／案",
+      "note": "修改案主既有 STL 的尺寸與局部形狀，交可切片的 STL；原案未列改動數量、列印方式或交件日。若限單一模型、一處局部修改、一次集中修訂，含網格修補與切片檢查、不含重建或實體試印，可報 US$140；估 3.5–4.25 小時，扣 10% 成交費約 US$30–36／小時。12/16 查核開放、123 份出價，競爭較高；推估 12/22 12:25 台灣時間結標，以平台倒數為準。部分案件投標需可用餘額。",
+      "url": "https://www.freelancer.com/projects/3d-print-design/modify-stl-for-printing",
+      "priority": 2,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／原文未列實作測驗",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-16",
+      "expires": 1797913509
+    },
+    {
       "category": "影片／音訊",
       "priority": 1,
       "type": "Project",
