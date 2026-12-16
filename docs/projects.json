@@ -1,6 +1,38 @@
 {
   "jobs": [
     {
+      "id": "freelancer-40868468",
+      "title": "聖誕櫥窗布置幕後｜單支 Instagram Reel",
+      "category": "影片／音訊",
+      "pay": "GBP £20–250／案",
+      "url": "https://www.freelancer.com/projects/av-editing/christmas-window-bts-reel-edit",
+      "expires": 1797964254,
+      "note": "用既有幕後素材剪出從空櫥窗到完成的過程，保留人物與現場氛圍。若限 45 秒成片、20 分鐘原片及一次集中修改，並用確認可商用的節慶音樂，可報 £130；估 4–5 小時，扣 10% 成交費後約 US$30–38／小時。查核時 135 份出價；預估台灣時間 12/23 02:30 結標。原案未列成片交期。",
+      "priority": 2,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／原文未列實作測驗",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-16"
+    },
+    {
+      "id": "freelancer-40868737",
+      "title": "掃描件與文件合併成單一 PDF",
+      "category": "AI／資料",
+      "pay": "USD US$250–750／案",
+      "url": "https://www.freelancer.com/projects/image-processing/convert-images-documents-pdf",
+      "expires": 1797979922,
+      "note": "將照片、掃描件及文書檔依序合併為一份可分享或列印的 PDF，檢查方向與清晰度。原案未列頁數或交期；若限 150 頁、提供排序清單、含一次集中修訂，不含 OCR 或重打，可報 US$300；估 7.5–9 小時，扣 10% 成交費後約 US$30–36／小時。查核時 61 份出價；預估台灣時間 12/23 06:52 結標。",
+      "priority": 2,
+      "type": "Project",
+      "source": "Freelancer",
+      "company": "Freelancer",
+      "screen": "競標／原文未列實作測驗",
+      "region": "遠端，未列地區限制",
+      "verified": "2026-12-16"
+    },
+    {
       "id": "freelancer-40868348",
       "title": "資料分析報表自動化｜交付腳本與操作說明",
       "category": "AI／資料",
@@ -14,7 +46,7 @@
       "screen": "競標／原文未列實作測驗",
       "region": "遠端，未列地區限制",
       "verified": "2026-12-16",
-      "expires": 1797959202
+      "expires": 1797382922
     },
     {
       "id": "freelancer-40867189",
@@ -30,7 +62,7 @@
       "screen": "競標／原文未列實作測驗",
       "region": "遠端，未列地區限制",
       "verified": "2026-12-16",
-      "expires": 1797913509
+      "expires": 1797382922
     },
     {
       "category": "影片／音訊",
